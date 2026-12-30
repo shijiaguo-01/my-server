@@ -1,0 +1,2 @@
+Hello from my-server!
+This file is served with sendfile zero-copy I/O.
